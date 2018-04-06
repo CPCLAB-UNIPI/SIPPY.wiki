@@ -21,7 +21,7 @@ different algorithms are available (also with the information criteria):
 * PARSIM-P;
 * PARSIM-K.
 
-The code has been implemented in Python 2.7 and requires the following packages:
+The code has been implemented in Python 2.7 (Download it [here](https://www.python.org/downloads/))and requires the following packages:
 NumPy, SciPy, control, math, Slycot.
 The Identification_code is distributed as packed file Identification_code.zip (download it from [here](https://github.com/GArmenise/SIPPY)) that contains the following items:
 * `user_guide.pdf`: documentation for Identification_code usage.
