@@ -1,5 +1,5 @@
 # Welcome to SIPPY!
-### System Identification Package for PYthon (SIPPY)
+### Systems Identification Package for PYthon (SIPPY)
 
 The main objective of this code is to provide different identification methods
 to build linear models of dynamic systems, starting from input-output collected
