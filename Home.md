@@ -6,7 +6,7 @@ to build linear models of dynamic systems, starting from input-output collected
 data. The models can be built as transfer functions or state-space models in
 discrete-time domain. The Python user has many options in terms of identification
 algorithms and in terms of settings to look for the best model. 
-It is originaly developed by Giuseppe Armenise at the Department of Civil and Industrial Engineering of University of Pisa under supervision of [Prof. Gabriele Pannocchia](https://people.unipi.it/gabriele_pannocchia/). The identification code is distributed under the LGPL license, meaning the code can be used royalty-free even in commercial applications.
+It is originally developed by Giuseppe Armenise at the Department of Civil and Industrial Engineering of University of Pisa under supervision of [Prof. Gabriele Pannocchia](https://people.unipi.it/gabriele_pannocchia/). The identification code is distributed under the LGPL license, meaning the code can be used royalty-free even in commercial applications.
 The developed code is quite simple to use and, having default settings, it can 
 be used by beginners but also by experts, having many adjustable settings that
 can be changed according to the particular case. Furthermore, there are some
