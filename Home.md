@@ -24,14 +24,7 @@ different algorithms are available (also with the information criteria):
 
 The code has been implemented in Python 2.7, compatible with Python 3.6, (download it [here](https://www.python.org/downloads/)) and requires the following packages:
 NumPy, SciPy, control, math, Slycot, Future (See installation instruction [here](http://python-future.org/quickstart.html#installation)).
-The Slycot package is available at:
-\begin{verbatim}
-https://pypi.python.org/pypi/slycot/0.2.0
-\end{verbatim}
-Alternatively the binaries can be found at:
-\begin{verbatim}
-https://www.lfd.uci.edu/~gohlke/pythonlibs/
-\end{verbatim}
+The Slycot package is available [here](https://pypi.python.org/pypi/slycot/0.2.0) or alternatively the binaries can be found [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/).
 
 The Identification_code is distributed as packed file Identification_code.zip (download it from [here](https://github.com/GArmenise/SIPPY)) that contains the following items:
 * `user_guide.pdf`: documentation for Identification_code usage.
