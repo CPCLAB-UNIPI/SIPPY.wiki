@@ -28,10 +28,10 @@ NumPy, SciPy, control, math, Slycot, Future (See installation instruction [here]
 The Slycot package is available [here](https://pypi.python.org/pypi/slycot/0.2.0) or alternatively the binaries can be found [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/).
 
 In order to make the installation easier, the user can simply use the quick command 
-$$\colorbox{mygray}{\color{black}\changefont{cmss}{b}{n}python setup.py install}$$
+`python setup.py install`
 in order to gather all the required packages all together.  
 
-SIPPY is distributed as packed file SIPPY.zip (download it from [here](https://github.com/GArmenise/SIPPY)) that contains the following items:
+SIPPY is distributed as packed file SIPPY.zip (download it from [here](https://github.com/CPCLAB-UNIPI/SIPPY)) that contains the following items:
 * `user_guide.pdf`: documentation for Identification_code usage.
 * `SIPPY/__init__.py`: main file containing the function that has to be recalled to perform the
 identifications.
