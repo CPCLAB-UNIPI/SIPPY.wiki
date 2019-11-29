@@ -50,8 +50,7 @@ not to use them.
 ### Main publication
 If you use SIPPY in your academic work, please cite the following paper:
 
-`
-@inproceedings{Armenise2018,
+`@inproceedings{Armenise2018,
   title={An {O}pen-{S}ource {S}ystem {I}dentification {P}ackage for {M}ultivariable {P}rocesses},
   author={Armenise, Giuseppe and Vaccari, Marco and Di Capaci, Riccardo Bacci and Pannocchia, Gabriele},
   booktitle={2018 UKACC 12th International Conference on Control (CONTROL)},
