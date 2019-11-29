@@ -50,11 +50,14 @@ not to use them.
 ### Main publication
 If you use SIPPY in your academic work, please cite the following paper:
 
-`@inproceedings{Armenise2018,
-title={An {O}pen-{S}ource {S}ystem {I}dentification {P}ackage for {M}ultivariable {P}rocesses},
-author={Armenise, Giuseppe and Vaccari, Marco and {Bacci di Capaci}, Riccardo and Pannocchia, Gabriele},
-booktitle={2018 UKACC 12th International Conference on Control (CONTROL)},
-pages={152--157},
-year={2018},
-organization={IEEE}
-}`
+<body><pre style="word-wrap: break-word; white-space: pre-wrap;">@inproceedings{armenise2018open,
+  title={An Open-Source System Identification Package for Multivariable Processes},
+  author={Armenise, Giuseppe and Vaccari, Marco and {Bacci di Capaci}, Riccardo and Pannocchia, Gabriele},
+  booktitle={2018 UKACC 12th International Conference on Control (CONTROL)},
+  pages={152--157},
+  year={2018},
+  organization={IEEE}
+}
+</pre></body>
+
+ 
