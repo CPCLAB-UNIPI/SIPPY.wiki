@@ -23,7 +23,7 @@ different algorithms are available (also with the information criteria):
 * PARSIM-K.
 
 ### Installation and package content 
-The code has been implemented in Python 2.7, compatible with Python 3.6, (download it [here](https://www.python.org/downloads/)) and requires the following packages:
+The code has been implemented in Python 2.7, compatible with Python 3.7, (download it [here](https://www.python.org/downloads/)) and requires the following packages:
 NumPy, SciPy, control, math, Slycot, Future (See installation instruction [here](http://python-future.org/quickstart.html#installation)).
 The Slycot package is available [here](https://pypi.python.org/pypi/slycot/0.2.0) or alternatively the binaries can be found [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/).
 
